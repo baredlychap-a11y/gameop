@@ -74,7 +74,7 @@ img{
   <h1>เติมคำให้ถูกต้อง</h1>
 
   <div class="img-box">
-    <!-- 🔽 ช่องว่างรูป (ใช้รูปจากเครื่องคุณ) -->
+    <!--  ช่องว่างรูป (ใช้รูปจากเครื่องคุณ) -->
     <img id="qImage" src="">
   </div>
 
@@ -173,9 +173,9 @@ function check(word){
   const correct = questions[index].answer;
   if(word === correct){
     score++;
-    document.getElementById("feedback").textContent = "✅ ถูกต้อง";
+    document.getElementById("feedback").textContent = " ถูกต้อง";
   }else{
-    document.getElementById("feedback").textContent = "❌ ผิด คำตอบคือ " + correct;
+    document.getElementById("feedback").textContent = " ผิด คำตอบคือ " + correct;
   }
   document.getElementById("score").textContent = "คะแนน: " + score;
 
@@ -183,7 +183,7 @@ function check(word){
   if(index < questions.length){
     setTimeout(loadQuestion, 800);
   }else{
-    document.getElementById("sentence").textContent = "🎉 จบเกมแล้ว!";
+    document.getElementById("sentence").textContent = " จบเกมแล้ว!";
     document.getElementById("choices").innerHTML = "";
   }
 }
